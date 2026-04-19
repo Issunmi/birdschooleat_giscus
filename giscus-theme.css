@@ -1,0 +1,87 @@
+.giscus-frame {
+  border-radius: var(--md-sys-shape-corner-large) !important;
+  border: none !important;
+  box-shadow: var(--md-sys-elevation-level1) !important;
+}
+
+.giscus textarea {
+  border-radius: var(--md-sys-shape-corner-medium) !important;
+  border: 1px solid var(--md-sys-color-outline) !important;
+  background-color: var(--md-sys-color-surface-container-low) !important;
+  color: var(--md-sys-color-on-surface) !important;
+  font-family: 'Noto Sans SC', sans-serif !important;
+}
+
+.giscus textarea:focus {
+  border-color: var(--md-sys-color-primary) !important;
+  outline: 2px solid var(--md-sys-color-primary) !important;
+  outline-offset: -2px !important;
+}
+
+.giscus .giscus-input {
+  border-radius: var(--md-sys-shape-corner-medium) !important;
+  background-color: var(--md-sys-color-surface-container) !important;
+  color: var(--md-sys-color-on-surface) !important;
+}
+
+.giscus .giscus-button {
+  border-radius: var(--md-sys-shape-corner-full) !important;
+  background-color: var(--md-sys-color-primary) !important;
+  color: var(--md-sys-color-on-primary) !important;
+  border: none !important;
+  font-family: 'Noto Sans SC', sans-serif !important;
+  font-weight: 500 !important;
+}
+
+.giscus .giscus-button:hover {
+  background-color: color-mix(in srgb, var(--md-sys-color-primary) 88%, transparent) !important;
+}
+
+.giscus .giscus-button:active {
+  background-color: color-mix(in srgb, var(--md-sys-color-primary) 80%, transparent) !important;
+}
+
+.giscus .giscus-comments {
+  color: var(--md-sys-color-on-surface) !important;
+}
+
+.giscus .giscus-comment {
+  background-color: var(--md-sys-color-surface-container-low) !important;
+  border-radius: var(--md-sys-shape-corner-medium) !important;
+  margin-bottom: 12px !important;
+  padding: 16px !important;
+}
+
+.giscus .giscus-comment .giscus-header {
+  color: var(--md-sys-color-on-surface) !important;
+}
+
+.giscus .giscus-comment .giscus-body {
+  color: var(--md-sys-color-on-surface-variant) !important;
+}
+
+.giscus .giscus-timestamp {
+  color: var(--md-sys-color-outline) !important;
+}
+
+.giscus a {
+  color: var(--md-sys-color-primary) !important;
+}
+
+.giscus .giscus-label {
+  background-color: var(--md-sys-color-secondary-container) !important;
+  color: var(--md-sys-color-on-secondary-container) !important;
+  border-radius: var(--md-sys-shape-corner-small) !important;
+  border: none !important;
+}
+
+.giscus .giscus-pagination {
+  color: var(--md-sys-color-on-surface-variant) !important;
+}
+
+.giscus .giscus-select {
+  border-radius: var(--md-sys-shape-corner-small) !important;
+  border: 1px solid var(--md-sys-color-outline) !important;
+  background-color: var(--md-sys-color-surface-container) !important;
+  color: var(--md-sys-color-on-surface) !important;
+}
